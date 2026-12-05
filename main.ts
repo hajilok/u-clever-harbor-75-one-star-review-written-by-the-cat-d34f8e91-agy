@@ -4,9 +4,9 @@ import { dirname, join } from "node:path";
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const OUTPUT_PATH = process.argv[2] ?? join(OUTPUT_DIR, "entry.txt");
 
-// Champion review selected after two-round blind two-order pairwise judging (Gen-2 winner G2-5, 108 ASCII bytes).
+// Round-2 Champion review selected after 3-generation blind two-order judging (G3-W-DOT, 118 ASCII bytes, 20 words).
 const REVIEW =
-  "1 star. His new standing desk abolished my lap mid-purr. I chewed the lift cord in protest; now it stays up.";
+  "1 star. Not waterproof. Nudged one iced coffee onto his work laptop. My bed went cold and staff wept unprofessionally.";
 
 function writeEntry(targetPath: string, text: string): void {
   const trimmed = text.trim();
